@@ -21,3 +21,8 @@ link to image:
   alt="Alt text"
   title="Optional title"
   style="display: inline-block; margin: 0 auto; max-width: 300px">
+
+
+link to image::::
+
+<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg" alt="Bluetooth Settings" title="Optional title">
