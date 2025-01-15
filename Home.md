@@ -15,4 +15,4 @@ Screen shot
 
 change size of image:
 
-<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/Bluetooth%20settings.jpg" width="100" height="100">
+<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/Bluetooth%20settings.jpg" width="420" height="220">
