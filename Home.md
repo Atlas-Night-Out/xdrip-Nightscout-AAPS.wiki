@@ -15,4 +15,4 @@
 
 link to image::::
 
-<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg" alt="Bluetooth Settings" title="Optional title">
+[[[/images/path/to/image.ext](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg)|ALT TEXT]]
