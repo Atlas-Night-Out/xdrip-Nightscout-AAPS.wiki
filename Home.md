@@ -14,8 +14,8 @@ Screen shot
 ![image](https://github.com/user-attachments/assets/70551393-af4e-40f7-9e92-b2228b3ad323)
 
 change size of image:
-
-<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/960x3395.jpg" width="auto" height="auto">
+860x3395
+<img src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/960x3395.jpg" width="860" height="3395">
 
 
 ![](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg)
