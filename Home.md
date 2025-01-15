@@ -15,4 +15,4 @@
 
 link to image::::
 
-[[https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg|ALT TEXT]]
+[link text](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg "ALT TEXT")
