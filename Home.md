@@ -12,3 +12,7 @@ image from Wiki
 
 Screen shot
 ![image](https://github.com/user-attachments/assets/70551393-af4e-40f7-9e92-b2228b3ad323)
+
+change size of image:
+
+<img src="https://github.com/user-attachments/assets/77a6f680-eff7-437a-927f-6348ed19e9dd" width="100" height="100">
