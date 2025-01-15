@@ -17,7 +17,7 @@ link to image:
 
 
 <img
-  src="[/path/to/img.jpg](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg)"
+  src="https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg"
   alt="Alt text"
   title="Optional title"
   style="display: inline-block; margin: 0 auto; max-width: 300px">
