@@ -12,5 +12,12 @@
 link to image:
 
 <a href="https://youtu.be/MOFB8t6Ywb8">
-  <img src="wiki_images/860x3395.jpg" alt="Click me!" />
+  <img src="[wiki_images/860x3395.jpg](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg)" alt="Click me!" />
 </a>
+
+
+<img
+  src="[/path/to/img.jpg](https://github.com/Atlas-Night-Out/my-project/blob/main/wiki_images/860x3395.jpg)"
+  alt="Alt text"
+  title="Optional title"
+  style="display: inline-block; margin: 0 auto; max-width: 300px">
