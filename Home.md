@@ -11,6 +11,6 @@
 
 link to image:
 
-<a href="https://www.youtube.com/watch?v=your-video-id">
+<a href="https://youtu.be/MOFB8t6Ywb8">
   <img src="wiki_images/860x3395.jpg" alt="Click me!" />
 </a>
